@@ -82,5 +82,8 @@ Instead of running from monsters, you *are* the haunting—and subtlety is your 
 ## 🚀 Getting Started (Local Setup)
 
 1. Clone the repository:
-   ```bash
+   bash
    git clone [https://github.com/hema008sri-collab/haunt-your-own-house.git](https://github.com/hema008sri-collab/haunt-your-own-house.git)
+   
+   http://localhost:8080/
+   
